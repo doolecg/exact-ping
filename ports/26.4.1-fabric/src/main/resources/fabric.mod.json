@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "exactping",
+  "version": "${version}",
+  "name": "Exact Ping",
+  "description": "Shows your ping as a number in the player list, coloured by how good it is.",
+  "authors": ["doolecg"],
+  "license": "MIT",
+  "icon": "exactping_icon.png",
+  "environment": "client",
+  "mixins": ["exactping.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25"
+  }
+}

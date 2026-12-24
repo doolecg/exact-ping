@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="exactping"
+version="${version}"
+displayName="Exact Ping"
+authors="doolecg"
+iconFile="exactping_icon.png"
+description='''Shows your ping as a number in the player list, coloured by how good it is.'''
+
+[[mixins]]
+config="exactping.mixins.json"
+
+[[dependencies.exactping]]
+    modId="minecraft"
+    type="required"
+    versionRange="[${minecraft_version}]"
+    ordering="NONE"
+    side="CLIENT"

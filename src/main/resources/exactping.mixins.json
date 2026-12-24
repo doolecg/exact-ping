@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.exactping.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ClientPacketListenerMixin", "PlayerTabOverlayMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
